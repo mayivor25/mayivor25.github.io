@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Margaret's Game Development Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101018;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5b0f2f, #111827);
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    nav {
+      background: #1f2937;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #1b1b27;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    h2 {
+      color: #ff4f87;
+      border-bottom: 2px solid #ff4f87;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      color: #ffd166;
+    }
+
+    .game-card {
+      margin-top: 25px;
+      padding: 20px;
+      background: #252538;
+      border-radius: 12px;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 8px 8px 8px 0;
+      padding: 10px 16px;
+      background: #ff4f87;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .buttons a:hover {
+      background: #e63e75;
+    }
+
+    .screenshot-box {
+      background: #33334a;
+      color: #ccc;
+      border: 2px dashed #777;
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      margin: 15px 0;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111827;
+      color: #aaa;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Margaret's Game Development Portfolio</h1>
+    <p>Final website for my game development projects, documentation, screenshots, videos, and playable games.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#games">Games</a>
+    <a href="#videos">Videos</a>
+    <a href="#reflection">Reflection</a>
+  </nav>
+
+  <section id="about">
+    <h2>About This Website</h2>
+    <p>
+      This website documents the games I created during the semester. It includes project descriptions,
+      screenshots, gameplay videos, and links to the final playable versions of my games.
+    </p>
+  </section>
+
+  <section id="games">
+    <h2>Final Games</h2>
+
+    <div class="game-card">
+      <h3>Game 1: TA/HO — Hospital Night: Missing Patient</h3>
+      <p>
+        <strong>Description:</strong> This is a horror-themed text adventure and hidden object game made in Unity.
+        The player explores a dark hospital, searches for clues, and tries to find the missing patient while moving
+        through different rooms.
+      </p>
+
+      <p><strong>Features:</strong></p>
+      <ul>
+        <li>Start menu and multiple scenes</li>
+        <li>Hospital horror theme</li>
+        <li>Scene transitions</li>
+        <li>Hidden object gameplay</li>
+        <li>Sound effects/music</li>
+        <li>ScriptableObject data included</li>
+      </ul>
+
+      <div class="screenshot-box">Add TA/HO screenshot here</div>
+
+      <div class="buttons">
+        <a href="PASTE_TAHO_ITCH_LINK_HERE" target="_blank">Play Game on Itch.io</a>
+        <a href="PASTE_TAHO_YOUTUBE_LINK_HERE" target="_blank">Watch Gameplay Video</a>
+      </div>
+    </div>
+
+    <div class="game-card">
+      <h3>Game 2: Hospital Escape Platformer</h3>
+      <p>
+        <strong>Description:</strong> This is a 2D platformer game made in Unity. The player moves through a hospital
+        escape level, jumps across platforms, avoids hazards, and reaches the goal to win.
+      </p>
+
+      <p><strong>Features:</strong></p>
+      <ul>
+        <li>Main menu</li>
+        <li>Player movement using A/D or arrow keys</li>
+        <li>Jumping with the space bar</li>
+        <li>Platforms</li>
+        <li>Win scene</li>
+        <li>Lose scene</li>
+        <li>Obstacle/spike hazard</li>
+      </ul>
+
+      <div class="screenshot-box">Add Platformer screenshot here</div>
+
+      <div class="buttons">
+        <a href="PASTE_PLATFORMER_ITCH_LINK_HERE" target="_blank">Play Game on Itch.io</a>
+        <a href="PASTE_PLATFORMER_YOUTUBE_LINK_HERE" target="_blank">Watch Gameplay Video</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos">
+    <h2>Gameplay Videos</h2>
+    <p>Below are links to my recorded gameplay videos for each project.</p>
+    <ul>
+      <li><a href="PASTE_TAHO_YOUTUBE_LINK_HERE" target="_blank">TA/HO Hospital Game Gameplay Video</a></li>
+      <li><a href="PASTE_PLATFORMER_YOUTUBE_LINK_HERE" target="_blank">Platformer Game Gameplay Video</a></li>
+    </ul>
+  </section>
+
+  <section id="reflection">
+    <h2>Semester Reflection</h2>
+    <p>
+      Throughout this semester, I learned how to create games using Unity, build scenes, add scripts, connect buttons,
+      use colliders, create playable Web builds, and upload my games online. One challenge I had was understanding how
+      to organize files and connect scripts correctly, but I improved by troubleshooting errors and testing my games step by step.
+    </p>
+    <p>
+      My favorite part was seeing the games become playable in the browser after building them and uploading them to Itch.io.
+    </p>
+  </section>
+
+  <footer>
+    <p>Created by Margaret Ayivor | Game Development Portfolio</p>
+  </footer>
+</body>
+</html>
